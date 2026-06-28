@@ -1,0 +1,25 @@
+{
+  "name": "owasp-security-hardening",
+  "version": "1.0.0",
+  "description": "A CommonJS Node.js security hardening toolkit inspired by OWASP principles.",
+  "main": "src/solve.js",
+  "scripts": {
+    "test": "jest --runInBand"
+  },
+  "keywords": [
+    "owasp",
+    "security",
+    "hardening",
+    "jwt",
+    "bcryptjs"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "jsonwebtoken": "^9.0.2"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0"
+  }
+}
